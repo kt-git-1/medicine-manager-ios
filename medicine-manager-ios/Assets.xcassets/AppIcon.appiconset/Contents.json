@@ -1,6 +1,7 @@
 {
   "images" : [
     {
+      "filename" : "med_1024_transparent_centered_scaled3.png",
       "idiom" : "universal",
       "platform" : "ios",
       "size" : "1024x1024"
